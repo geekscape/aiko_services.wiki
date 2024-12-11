@@ -1,8 +1,10 @@
 # Aiko Services Wiki
 
+[Glossary](https://github.com/geekscape/aiko_services/wiki/Glossary) providing background information for key concepts
+
 ## Roadmap for v1.0
 
-- [GitHub discussion covering a very high-level set of goals](https://github.com/geekscape/aiko_services/discussions/17)
+- [GitHub discussion covering a high-level set of goals](https://github.com/geekscape/aiko_services/discussions/17)
 
 ## Work In Progress
 
