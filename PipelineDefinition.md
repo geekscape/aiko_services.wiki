@@ -1,14 +1,22 @@
-A PipelineDefinition describes how to construct an Aiko Pipeline(Actor), which is a [data-flow programming](https://en.wikipedia.org/wiki/Dataflow_programming) graph ... consisting of PipelineElements(Actor).
+A PipelineDefinition describes how to construct an Aiko Pipeline(Actor), which is a [data-flow programming](https://en.wikipedia.org/wiki/Dataflow_programming) graph ... consisting of PipelineElements(Actors).
 
                                             /--> <pipeline_element_1> --\
     <pipeline> ::=  <pipeline_element_0> -->                             +--> <pipeline_element_3>
                                             \--> <pipeline_element_2> --/
 
+The `aiko_pipeline` command uses the PipelineDefinition as part of creating a running Pipeline
+
+    aiko_pipeline create <pipeline_definition> <optional_parameters>
+
 # Pipeline Definition schema
 
-The format is specified by [main/pipeline.py:PIPELINE_DEFINITION_SCHEMA](https://github.com/search?q=repo%3Ageekscape/aiko_services%20PIPELINE_DEFINITION_SCHEMA&type=code)
+The schema is specified by [main/pipeline.py:PIPELINE_DEFINITION_SCHEMA](https://github.com/search?q=repo%3Ageekscape/aiko_services%20PIPELINE_DEFINITION_SCHEMA&type=code)
 
 # Pipeline Definition example
+
+- Run `aiko_pipeline create pipeline_example.json --stream 1`
+- See [examples/pipeline/pipeline_example.json](https://github.com/geekscape/aiko_services/blob/master/src/aiko_services/examples/pipeline/pipeline_example.json)
+- See [examples/pipeline/elements.py](https://github.com/geekscape/aiko_services/blob/master/src/aiko_services/examples/pipeline/elements.py)
 
 ```
 {
