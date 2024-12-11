@@ -1,4 +1,4 @@
-A PipelineDefinition describes how to construct an Aiko Pipeline(Actor), which is a [data-flow programming](https://en.wikipedia.org/wiki/Dataflow_programming) graph ... consisting of PipelineElements(Actors).
+A PipelineDefinition describes how to construct an Aiko Services Pipeline(Actor), which is a [data-flow programming](https://en.wikipedia.org/wiki/Dataflow_programming) graph ... consisting of PipelineElements(Actors).
 
                                             /--> <pipeline_element_1> --\
     <pipeline> ::=  <pipeline_element_0> -->                             +--> <pipeline_element_3>
