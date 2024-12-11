@@ -4,7 +4,7 @@ A PipelineDefinition describes how to construct an Aiko Pipeline(Actor), which i
     <pipeline> ::=  <pipeline_element_0> -->                             +--> <pipeline_element_3>
                                             \--> <pipeline_element_2> --/
 
-# Pipeline Definition format
+# Pipeline Definition schema
 
 The format is specified by [main/pipeline.py:PIPELINE_DEFINITION_SCHEMA](https://github.com/search?q=repo%3Ageekscape/aiko_services%20PIPELINE_DEFINITION_SCHEMA&type=code)
 
