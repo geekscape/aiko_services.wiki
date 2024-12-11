@@ -8,7 +8,11 @@
 
 ## Work In Progress
 
-- [Agents and Large Language Models (LLM)](https://github.com/geekscape/aiko_services/wiki/WIP:-Agents-and-Large-Language-Models-(LLM))
-- [Distributed system](https://github.com/geekscape/aiko_services/wiki/WIP:-Distributed-System)
+- [WIP: Agents and Large Language Models (LLM)](https://github.com/geekscape/aiko_services/wiki/WIP:-Agents-and-Large-Language-Models-(LLM))
+- [WIP: Distributed system](https://github.com/geekscape/aiko_services/wiki/WIP:-Distributed-System)
 - Pipelines
-  - [Pipeline Definition](https://github.com/geekscape/aiko_services/wiki/WIP:-Pipeline-Definition)
+  - [WIP: PipelineDefinition](https://github.com/geekscape/aiko_services/wiki/WIP:-PipelineDefinition)
+
+## Reference pages
+
+- [PipelineDefinition](https://github.com/geekscape/aiko_services/wiki/PipelineDefinition)
