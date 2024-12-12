@@ -1,8 +1,10 @@
-[PipelineDefinition reference page](https://github.com/geekscape/aiko_services/wiki/PipelineDefinition)
+[**PipelineDefinition reference page**](https://github.com/geekscape/aiko_services/wiki/PipelineDefinition)
 
 # In-progress design notes
 
-## Pipeline Graph Path names
+## 2024-12-12: Pipeline Graph Path names
+
+[**Discussion page**](https://github.com/geekscape/aiko_services/discussions/26)
 
 **The current PipelineDefinition** uses the name of the first PipelineElement in a Graph Path as the name of the Graph Path.  This is an indirect, inflexible and non-obvious means of naming Graph Paths.  If multiple Graph Paths start with the same PipelineElement, then the PipelineElement needs to appear more than once in the "elements" list and be renamed accordingly ... not elegant at all !
 
