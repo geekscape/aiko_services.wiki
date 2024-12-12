@@ -1,3 +1,5 @@
+**Design notes ... [WIP: PipelineDefinition](https://github.com/geekscape/aiko_services/wiki/WIP:-PipelineDefinition)**
+
 A PipelineDefinition describes how to construct an Aiko Services Pipeline, which is a [data-flow programming](https://en.wikipedia.org/wiki/Dataflow_programming) graph ... consisting of PipelineElements.
 
                                             /--> <pipeline_element_1> --\
